@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>367</width>
+    <height>329</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Добавление заказа</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="label">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Дата заказа</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="order_date_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_2">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Дата доставки</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="delivery_date_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_3">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>ID пункта выдачи</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="pickup_id_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_4">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>ID клиента</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="clinet_id_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_5">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Code</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="code_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_6">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Статус</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="status_input">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="add_btn">
+     <property name="styleSheet">
+      <string notr="true">font: 10pt &quot;Times New Roman&quot;;
+background-color: rgb(0, 250, 154);</string>
+     </property>
+     <property name="text">
+      <string>Добавить</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
